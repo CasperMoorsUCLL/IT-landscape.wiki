@@ -1,6 +1,12 @@
 1. Inleiding tot Docker:
-  - Korte uitleg over wat Docker is en waarom het wordt gebruikt.
-  - Belangrijkste concepten van Docker, zoals containers, images, Dockerfile en Docker Hub.
+  - Docker helpt ontwikkelaars hun ideëen tot leven te brengen door de complexiteit van 
+    app-ontwikkeling te overwinnen. Actief gebruikt door miljoenen ontwikkelaars over de 
+    hele wereld.
+
+  - Docker is een open platform voor het ontwikkelen, verzenden en uitvoeren van applicaties. Met Docker kunt u uw applicaties zo van uw infrastructuur 
+    scheiden u kunt snel software leveren. Met Docker kunt u uw infrastructuur beheren op dezelfde manier beheert u uw applicaties. Door te profiteren 
+    van Docker's methodologieën voor het verzenden, testen en implementeren van code, dat kan de vertraging tussen het schrijven van code en het 
+    uitvoeren ervan aanzienlijk verminderen.
 
 2. Installatie-instructies:
   - Stapsgewijze instructies voor het installeren van Docker op verschillende besturingssystemen (Windows, macOS, Linux).
