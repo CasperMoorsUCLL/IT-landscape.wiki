@@ -86,16 +86,16 @@
     * Bouw de Docker-image: Nadat je de Dockerfile hebt gemaakt, navigeer je naar de directory waarin de Dockerfile zich bevindt en voer je het docker 
       build commando uit, gevolgd door een tag om de image een naam te geven. 
   - Voorbeeld Dockerfile met eenvoudige instructies, zoals het bouwen van een image met een eenvoudige webserver.
-    - # Gebruik een lichtgewicht basisimage
+    - (#)Gebruik een lichtgewicht basisimage
       FROM alpine:latest
 
-      # Installeer de Apache HTTP-server
+      (#) Installeer de Apache HTTP-server
       RUN apk --update add apache2
 
-      # Kopieer een index.html bestand naar de juiste locatie voor de webserver
+      (#) Kopieer een index.html bestand naar de juiste locatie voor de webserver
       COPY index.html /var/www/localhost/htdocs/
 
-      # Stel de uitvoerbare opdracht in om de Apache-server te starten
+      (#) Stel de uitvoerbare opdracht in om de Apache-server te starten
       CMD ["httpd", "-D", "FOREGROUND"]
 
     - Dit Dockerfile-voorbeeld doet het volgende:
