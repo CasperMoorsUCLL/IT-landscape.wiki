@@ -51,6 +51,9 @@
       - start docker desktop met het commando: systemctl --user start docker-desktop
 
   - Verwijzing naar bronnen waar je hulp kan vinden als ze problemen ondervinden bij het installatieproces.
+    - https://docs.docker.com/desktop/install/ubuntu/
+    - https://docs.docker.com/desktop/install/windows-install/
+    - https://docs.docker.com/desktop/install/mac-install/
 
 3. Basiscommando's:
   - Overzicht van enkele basiscommando's voor Docker, zoals: 
