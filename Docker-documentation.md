@@ -56,19 +56,109 @@
     - https://docs.docker.com/desktop/install/mac-install/
 
 3. Basiscommando's:
-  - Overzicht van enkele basiscommando's voor Docker, zoals: 
-     - docker run
-     - docker build
-     - docker ps
-     - docker images
-  - Korte uitleg van de functie van elk commando en hoe het te gebruiken.
+  - Overzicht van enkele basiscommando's voor Docker met een korte uitleg, zoals: 
+     - docker run: docker run <image_name>, Hiermee kun je een container uitvoeren op basis van een Docker-image. 
+     - docker build: docker build -t <image_name>, Bouwt een Docker-image vanuit een Dockerfile in de huidige directory. 
+     - docker ps: docker ps, Toont actieve Docker-containers met hun status, ID en poortinformatie.
+     - docker images: docker images, Geeft een lijst weer van alle gedownloade of gemaakte Docker-images op je systeem.
+ 
 
 4. Dockerfile:
   - Uitleg over wat een Dockerfile is en hoe het wordt gebruikt om Docker-images aan te maken.
-  - Voorbeeld Dockerfile met eenvoudige instructies, zoals het bouwen van een image met een eenvoudige webserver. Je mag hiervoor de Dockerfile van het 
-    voorbeeldproject gebruiken.
+  - Een Dockerfile is een tekstbestand waarin de configuratie wordt gespecificeerd die nodig is om een Docker-image te maken. Het bevat instructies voor 
+    het bouwen van een Docker-image, zoals welk basismiddel te gebruiken, welke softwarepakketten moeten worden geïnstalleerd, welke bestanden moeten 
+    worden gekopieerd en welke commando's moeten worden uitgevoerd bij het maken van de image.
+
+    Hier is een beknopt overzicht van hoe een Dockerfile wordt gebruikt om Docker-images aan te maken:
+
+    * Bepaal een basisimage: De eerste regel in een Dockerfile specificeert het basisimage waarop je wilt voortbouwen. Dit kan een officieel Docker-image 
+      zijn van een besturingssysteem zoals Ubuntu, Debian, CentOS, of een ander image dat je wilt gebruiken als basis voor je eigen applicatie.
+    * Voeg benodigde dependencies toe: Je kunt vervolgens instructies toevoegen om alle benodigde dependencies en softwarepakketten te installeren die je 
+      applicatie nodig heeft om te draaien. Dit kan worden gedaan met behulp van pakketbeheerders zoals apt voor Debian/Ubuntu of yum voor CentOS.
+    * Kopieer bestanden naar de image: Je kunt bestanden en mappen van je lokale systeem naar de image kopiëren met behulp van de COPY instructie. 
+      Hiermee kun je bijvoorbeeld de broncode van je applicatie naar de image kopiëren.
+    * Stel werkdirectory in: De WORKDIR instructie stelt de werkdirectory in voor alle volgende instructies in de Dockerfile. Dit helpt bij het 
+      organiseren van de bestanden en het uitvoeren van commando's vanuit de juiste context.
+    * Voer commando's uit: Met behulp van de RUN instructie kun je commando's uitvoeren binnen de Docker-container tijdens het bouwproces. Dit kan worden 
+      gebruikt voor zaken als het compileren van code, het installeren van afhankelijkheden, of het uitvoeren van configuratieopdrachten.
+    * Definieer uitvoerbaarheid: Als je een opdracht wilt specificeren die moet worden uitgevoerd wanneer een container wordt gestart op basis van het 
+      gegenereerde image, gebruik je de CMD of ENTRYPOINT instructie. Dit geeft aan welk proces de container moet uitvoeren wanneer deze wordt gestart.
+    * Bouw de Docker-image: Nadat je de Dockerfile hebt gemaakt, navigeer je naar de directory waarin de Dockerfile zich bevindt en voer je het docker 
+      build commando uit, gevolgd door een tag om de image een naam te geven. 
+  - Voorbeeld Dockerfile met eenvoudige instructies, zoals het bouwen van een image met een eenvoudige webserver.
+    - # Gebruik een lichtgewicht basisimage
+      FROM alpine:latest
+
+      # Installeer de Apache HTTP-server
+      RUN apk --update add apache2
+
+      # Kopieer een index.html bestand naar de juiste locatie voor de webserver
+      COPY index.html /var/www/localhost/htdocs/
+
+      # Stel de uitvoerbare opdracht in om de Apache-server te starten
+      CMD ["httpd", "-D", "FOREGROUND"]
+
+    - Dit Dockerfile-voorbeeld doet het volgende:
+      Het begint met het gebruik van het lichtgewicht Alpine Linux-basisimage.
+      Het installeert Apache HTTP-server binnen de Docker-container met behulp van de apk pakketbeheerder.
+      Het kopieert een index.html bestand van de host naar de container. Dit bestand wordt vervolgens in de standaardmap van de Apache-webserver 
+      geplaatst.
+      Tot slot stelt het de uitvoerbare opdracht in om de Apache-server te starten met het commando httpd -D FOREGROUND.
 
 5. Docker Compose:
   - Introductie tot Docker Compose en hoe het wordt gebruikt om meerdere Docker-containers te beheren.
-  - Voorbeeld van een eenvoudig docker-compose.yml-bestand voor het opzetten van een omgeving met meerdere services. Je mag hiervoor het docker- 
-    compose.yml bestand gebruiken van het voorbeeldproject.
+  - Docker Compose is een tool die wordt gebruikt om het beheer van meerdere Docker-containers te vergemakkelijken. Het stelt ontwikkelaars in staat om 
+    een applicatie te definiëren en te draaien, bestaande uit meerdere services, elk draaiend in een afzonderlijke Docker-container. Dit maakt het 
+    mogelijk om complexe applicaties gemakkelijk te ontwikkelen, testen en implementeren in verschillende omgevingen.
+
+    Hier is een inleiding tot Docker Compose en hoe het wordt gebruikt:
+
+  - Definitie van services: In een Docker Compose-bestand, meestal genaamd docker-compose.yml, worden de services gedefinieerd die de applicatie vormen. 
+    Elke service wordt beschreven met parameters zoals het gebruikte Docker-image, de poorten die moeten worden blootgesteld, eventuele volumes die      
+    moeten worden gekoppeld, omgevingsvariabelen, netwerkconfiguraties, enzovoort.
+  - Beschrijving van de applicatiestructuur: Docker Compose maakt het mogelijk om de relaties tussen verschillende services te definiëren. Bijvoorbeeld, 
+    als een service afhankelijk is van een database, kan die afhankelijkheid worden gespecificeerd, zodat Docker Compose weet in welke volgorde de 
+    containers moeten worden gestart.
+  - Gemakkelijke configuratie en implementatie: Docker Compose maakt het gemakkelijk om een gehele applicatie met meerdere services op te zetten met een 
+    enkele opdracht. Door simpelweg docker-compose up uit te voeren in de map waar het docker-compose.yml-bestand zich bevindt, worden alle services 
+    gestart volgens de specificaties in dat bestand.
+  - Beheer van omgevingen: Docker Compose maakt het mogelijk om verschillende omgevingen te definiëren, zoals ontwikkeling, testen en productie. Met 
+    behulp van omgevingsvariabelen in het Compose-bestand kunnen configuratieparameters worden aangepast voor elke omgeving, waardoor een consistente 
+    aanpak voor het draaien van de applicatie wordt geboden in verschillende scenario's.
+  - Schaalbaarheid en replicatie: Docker Compose biedt ook ondersteuning voor het schalen van services. Als een bepaalde service meerdere instanties 
+    nodig heeft, kan dit eenvoudig worden geconfigureerd in het Docker Compose-bestand, waardoor het aantal containers dat die service draait kan worden 
+    gespecificeerd.
+  - Voorbeeld van een eenvoudig docker-compose.yml-bestand voor het opzetten van een omgeving met meerdere services. 
+  - version: '3.8'
+
+    services:
+      web:
+        image: nginx:latest
+        ports:
+          - "80:80"
+        volumes:
+          - ./html:/usr/share/nginx/html
+        depends_on:
+          - db
+
+      db:
+        image: mysql:latest
+        environment:
+          MYSQL_ROOT_PASSWORD: mysecretpassword
+          MYSQL_DATABASE: mydatabase
+          MYSQL_USER: myuser
+          MYSQL_PASSWORD: mypassword
+        volumes:
+          - ./db_data:/var/lib/mysql
+
+  - In dit docker-compose.yml-bestand definiëren we twee services: web en db.
+
+  - web: Deze service gebruikt het Nginx Docker-image. We binden de poort 80 van de container aan poort 80 van de host zodat de webserver bereikbaar is 
+    via de hostmachine. We koppelen ook een volume (./html) zodat de HTML-bestanden voor de webserver vanaf de host kunnen worden geladen. De depends_on- 
+    optie geeft aan dat deze service afhankelijk is van de service db, wat betekent dat de databasecontainer eerst moet worden gestart voordat de 
+    webservercontainer wordt gestart.
+  - db: Deze service gebruikt het MySQL Docker-image. We stellen enkele omgevingsvariabelen in die worden gebruikt om de MySQL-configuratie te bepalen, 
+    zoals het wachtwoord voor de rootgebruiker, de naam van de database en de inloggegevens voor een standaardgebruiker. We koppelen ook een volume 
+    (./db_data) zodat de databasegegevens persistent worden opgeslagen op de host.
+  - Met dit docker-compose.yml-bestand kunnen we met één enkele opdracht (docker-compose up) onze webapplicatie starten, met zowel de Nginx-webserver als 
+    de MySQL-database draaiend in afzonderlijke Docker-containers.
