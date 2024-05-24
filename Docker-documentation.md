@@ -9,7 +9,7 @@
     uitvoeren ervan aanzienlijk verminderen.
 
 2. Installatie-instructies:
-  1. docker voor windows:
+  * docker voor windows:
       - Download de installer door de download knop op de docker website, of van de release notes (https://docs.docker.com/desktop/release- 
         notes/).
       - Double-click Docker Desktop Installer.exe om de installer te runnen. By default, Docker Desktop is geïnstalleerd op C:\Program 
@@ -20,7 +20,7 @@
       - Volg de instructies op de installatiewizard om het installatieprogramma te autoriseren en ga verder met de installatie.
       - Selecteer wanneer de installatie succesvol is Dichtbij om het installatieproces te voltooien.
 
-  2. docker voor macOS:
+  * docker voor macOS:
       - Download het installatieprogramma met de downloadknoppen bovenaan de pagina of vanaf de release notes(https://docs.docker.com/desktop/release- 
         notes/).
       - Dubbelklikken Docker.dmg om het installatieprogramma te openen en sleep vervolgens het Docker-pictogram naar de Toepassingen map. Standaard is 
@@ -38,7 +38,7 @@
         wachtwoord in om uw keuze te bevestigen.
 
 
-  3. docker voor Linux(Ubuntu):
+  * docker voor Linux(Ubuntu):
       - update eerst het pakketsysteem met het commando: sudo apt-get update
       - daarna het commando: sudo apt-get install ./docker-desktop-<version>-<arch>.deb
       - Het post-install script: - Stelt de mogelijkheid in op het Docker Desktop-binaire bestand om bevoorrechte poorten in kaart te brengen en 
