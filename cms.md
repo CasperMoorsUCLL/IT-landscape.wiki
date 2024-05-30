@@ -22,6 +22,17 @@
 
     a. Stapsgewijze instructies voor het opstarten van jouw gekozen CMS via Docker.
 
+       - de eerste stap is het commando "docker run --name my-mysql -e MYSQL_ROOT_PASSWORD=kundra@123 -d mysql", waarbij je het gedeelte 'my-mysql' kan 
+         veranderen naar de naam naar uw keuze en achter het = je wachtwoord. Dit maakt een container aan.
+
+       - De tweede stap is het commando "docker run --name my-wordpress --link my-mysql:mysql -p 8080:80 -d wordpress", waarbij je de 'my-mysql' weer 
+         verandert naar je eigen naam.
+
+       - De derde stap is het volgende commando: "docker exec -it my-mysql mysql -u root -p", waarbij je weer de 'my-mysql' weer verandert naar je eigen 
+         naam.
+
+       - De laatste stap is het commanddo "create database wordpress;", om een database aan te maken genaamd wordpress.
+
     b. Verwijzing naar bronnen waar je hulp kan vinden als ze problemen ondervinden bij het opstartproces.
 
 
