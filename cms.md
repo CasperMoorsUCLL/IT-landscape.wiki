@@ -34,13 +34,38 @@
        - De laatste stap is het commanddo "create database wordpress;", om een database aan te maken genaamd wordpress.
 
     b. Verwijzing naar bronnen waar je hulp kan vinden als ze problemen ondervinden bij het opstartproces.
-
+       
+       - een aantal bronnen die je kan raadplegen zijn: 
+           - Docker Docs(https://docs.docker.com)
+           - Stack overflow(https://stackoverflow.com)
 
 
 3. Jouw cv pagina:
 
     a. Beschrijf welke stappen je ondernomen hebt om jouw cv pagina te maken.
 
+       - eerst via docker desktop de nodige containers opgestart.
+       - daarna link bovenaan op edit page gedrukt om zo het edit programma op te starten.
+       - de volgende stap is om een foto en mijn naam toe te voegen
+       - vervolgens heb ik mijn profiel, vaardigheden, ervaring en talen toegevoegd.
+
     b. Voeg screenshots toe waarbij je de stappen aantoont.
 
+- hier moet je de containers openen en op de port klikken om naar de pagina te gaan.
+![docker desktop opstarten](https://github.com/CasperMoorsUCLL/IT-landscape/assets/113981445/5cb105a7-d742-4c65-935a-87334fe0fff6)
+
+- hier klik je op edit page
+
+![open de edit pagina](https://github.com/CasperMoorsUCLL/IT-landscape/assets/113981445/c6890cc0-a74e-4a4d-8296-8f930432192d)
+
+- hier voeg ik mijn naam toe en kan je zien hoe de foto aangepast zou kunnen worden.
+![naam toevoegen](https://github.com/CasperMoorsUCLL/IT-landscape/assets/113981445/8084d277-94cf-42f8-826e-251d63fe6574)
+![foto aanpassen ](https://github.com/CasperMoorsUCLL/IT-landscape/assets/113981445/2c66128e-101a-4103-ac5a-f0222900f308)
+
+- hier gebruik ik de quote om mijn tekst in te schrijven omdat ik dit een mooie lay-out vond.
+![quote toevoegen](https://github.com/CasperMoorsUCLL/IT-landscape/assets/113981445/5238c542-d46f-43de-8bb4-c126d8f24d54)
+
     c. Voeg ook een screenshot toe met het eindresultaat.
+
+![Schermopname_4-6-2024_141120_](https://github.com/CasperMoorsUCLL/IT-landscape/assets/113981445/5424748b-7986-418a-8270-96011a1552a5)
+
