@@ -1,5 +1,22 @@
-a. inleiding mongodb
+a. inleiding MongoDB
 
-b. uitleg commandos
+MongoDB is een open-source NoSQL-database die wordt beheerd door MongoDB Inc. Het valt onder de categorie van documentgeoriënteerde databases, dit betekent dat het gegevens opslaat in JSON-achtige documenten met dynamische schema's. Dit maakt het flexibel en scaleable, en het kan goed omgaan met ongestructureerde gegevens.
 
-c. beheer, hoe mongodb configureren
+MongoDB wordt vaak gebruikt in moderne applicaties die snel moeten kunnen scalen en veranderen. Het biedt een krachtig alternatief voor traditionele relationele databases door zijn flexibiliteit, schaalbaarheid en uitgebreide functieset.
+
+b. uitleg commando's
+show dbs - geeft alle databases die in ons systeem staat weer.
+use <naam database> hiermee word je in de gekozen database geplaatst.
+db - geeft de naam van de database weer waar je in zit.
+db.<collection>.find() - geeft de inhoud van de database weer.
+db.<collection>.find({ field: "value" }) - zo kan je gericht zoeken in de database.
+db.<collection>.find({ parent_field.embedded_field: "value" }) - om een field binnen een embedded document te vinden.
+
+db.<collection>.find({ field: {$gt/$lt/$gte/$lte: value} })
+$gt, $lt - laat alle waarden zien die groter/kleiner zijn dan de  gegeven value.
+$gte, $lte - laat alle waarden zien die groter/kleiner en gelijk aan de value is.
+
+db.<collection>.find({ field: "value" }).sort("field": 1) - zo sorteer je alfabetisch.
+db.<collection>.find({ field: "value" }).sort("field": -1) - zo sorteer je van hoog naar laag.
+
+c. beheer, hoe MongoDB configureren
