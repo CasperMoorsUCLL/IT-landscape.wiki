@@ -1,4 +1,4 @@
-1. Inleiding tot Docker:
+# 1. Inleiding tot Docker:
   - Docker helpt ontwikkelaars hun ideeën tot leven te brengen door de complexiteit van 
     app-ontwikkeling te overwinnen. Actief gebruikt door miljoenen ontwikkelaars over de 
     hele wereld.
@@ -8,7 +8,7 @@
     van Docker's methodologieën voor het verzenden, testen en implementeren van code, dat kan de vertraging tussen het schrijven van code en het 
     uitvoeren ervan aanzienlijk verminderen.
 
-2. Installatie-instructies:
+# 2. Installatie-instructies:
   * docker voor windows:
       - Download de installer door de download knop op de docker website, of van de release notes (https://docs.docker.com/desktop/release- 
         notes/).
@@ -55,7 +55,7 @@
     - https://docs.docker.com/desktop/install/windows-install/
     - https://docs.docker.com/desktop/install/mac-install/
 
-3. Basiscommando's:
+# 3. Basiscommando's:
   - Overzicht van enkele basiscommando's voor Docker met een korte uitleg, zoals: 
      - docker run: docker run <image_name>, Hiermee kun je een container uitvoeren op basis van een Docker-image. 
      - docker build: docker build -t <image_name>, Bouwt een Docker-image vanuit een Dockerfile in de huidige directory. 
@@ -63,7 +63,7 @@
      - docker images: docker images, Geeft een lijst weer van alle gedownloade of gemaakte Docker-images op je systeem.
  
 
-4. Dockerfile:
+# 4. Dockerfile:
   - Uitleg over wat een Dockerfile is en hoe het wordt gebruikt om Docker-images aan te maken.
   - Een Dockerfile is een tekstbestand waarin de configuratie wordt gespecificeerd die nodig is om een Docker-image te maken. Het bevat instructies voor 
     het bouwen van een Docker-image, zoals welk basismiddel te gebruiken, welke softwarepakketten moeten worden geïnstalleerd, welke bestanden moeten 
@@ -105,7 +105,7 @@
       geplaatst.
       Tot slot stelt het de uitvoerbare opdracht in om de Apache-server te starten met het commando httpd -D FOREGROUND.
 
-5. Docker Compose:
+# 5. Docker Compose:
   - Introductie tot Docker Compose en hoe het wordt gebruikt om meerdere Docker-containers te beheren.
   - Docker Compose is een tool die wordt gebruikt om het beheer van meerdere Docker-containers te vergemakkelijken. Het stelt ontwikkelaars in staat om 
     een applicatie te definiëren en te draaien, bestaande uit meerdere services, elk draaiend in een afzonderlijke Docker-container. Dit maakt het 
