@@ -1,13 +1,13 @@
 # 1. Inleiding tot Wordpress
 
-    ## Korte uitleg over Wordpress.
+    a. Korte uitleg over Wordpress.
 
        WordPress is een open-source content management systeem (CMS) dat oorspronkelijk werd ontwikkeld voor het creëren van blogs, maar is inmiddels 
        uitgegroeid tot een volwaardig platform voor allerlei soorten websites, van persoonlijke blogs tot uitgebreide zakelijke websites en webshops. Het 
        systeem werd voor het eerst gelanceerd in 2003 door Matt Mullenweg en Mike Little en is sindsdien uitgegroeid tot een van de meest populaire CMS- 
        platforms ter wereld.
 
-    ## Belangrijkste concepten van Wordpress, zoals editors, achterliggende programmeertaal, populaire websites die het CMS gebruiken.
+    b. Belangrijkste concepten van Wordpress, zoals editors, achterliggende programmeertaal, populaire websites die het CMS gebruiken.
 
        - Gebruiksvriendelijkheid: WordPress biedt een intuïtieve gebruikersinterface die zelfs voor beginners gemakkelijk te begrijpen en te gebruiken 
          is. Hierdoor kunnen gebruikers zonder veel technische kennis toch professionele websites bouwen en beheren.
@@ -20,7 +20,7 @@
 
 # 2. Opstart-instructies
 
-   ##  Stapsgewijze instructies voor het opstarten van Wordpress via Docker.
+   a.  Stapsgewijze instructies voor het opstarten van Wordpress via Docker.
 
        - de eerste stap is het commando "docker run --name my-mysql -e MYSQL_ROOT_PASSWORD=kundra@123 -d mysql", waarbij je het gedeelte 'my-mysql' kan 
          veranderen naar de naam naar uw keuze en achter het = je wachtwoord. Dit maakt een container aan.
@@ -33,7 +33,7 @@
 
        - De laatste stap is het commanddo "create database wordpress;", om een database aan te maken genaamd wordpress.
 
-    ## Verwijzing naar bronnen waar je hulp kan vinden als ze problemen ondervinden bij het opstartproces.
+    b. Verwijzing naar bronnen waar je hulp kan vinden als ze problemen ondervinden bij het opstartproces.
        
        - een aantal bronnen die je kan raadplegen zijn: 
            - Docker Docs(https://docs.docker.com)
@@ -42,15 +42,14 @@
 
 # 3. Jouw cv pagina
 
-    ## Beschrijf welke stappen je ondernomen hebt om jouw cv pagina te maken.
+    a. Beschrijf welke stappen je ondernomen hebt om jouw cv pagina te maken.
 
        - eerst via docker desktop de nodige containers opgestart.
        - daarna link bovenaan op edit page gedrukt om zo het edit programma op te starten.
        - de volgende stap is om een foto en mijn naam toe te voegen
        - vervolgens heb ik mijn profiel, vaardigheden, ervaring en talen toegevoegd.
 
-    ## Voeg screenshots toe waarbij je de stappen aantoont.
-
+    b. Voeg screenshots toe waarbij je de stappen aantoont.
 - hier moet je de containers openen en op de port klikken om naar de pagina te gaan.
 ![docker desktop opstarten](https://github.com/CasperMoorsUCLL/IT-landscape/assets/113981445/5cb105a7-d742-4c65-935a-87334fe0fff6)
 
