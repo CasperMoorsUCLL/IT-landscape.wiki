@@ -1,26 +1,26 @@
-1. inleiding MongoDB
+# inleiding MongoDB
 
 MongoDB is een open-source NoSQL-database die wordt beheerd door MongoDB Inc. Het valt onder de categorie van documentgeoriënteerde databases, dit betekent dat het gegevens opslaat in JSON-achtige documenten met dynamische schema's. Dit maakt het flexibel en scaleable, en het kan goed omgaan met ongestructureerde gegevens.
 
 MongoDB wordt vaak gebruikt in moderne applicaties die snel moeten kunnen scalen en veranderen. Het biedt een krachtig alternatief voor traditionele relationele databases door zijn flexibiliteit, schaalbaarheid en uitgebreide functieset.
 
-2. uitleg commando's
-- show dbs - geeft alle databases die in ons systeem staat weer.
-- use <naam database> hiermee word je in de gekozen database geplaatst.
-- db - geeft de naam van de database weer waar je in zit.
-- db.<collection>.find() - geeft de inhoud van de database weer.
-- db.<collection>.find({ field: "value" }) - zo kan je gericht zoeken in de database.
-- db.<collection>.find({ parent_field.embedded_field: "value" }) - om een field binnen een embedded document te vinden.
+# uitleg commando's
+- show dbs   -   geeft alle databases die in ons systeem staat weer.
+- use <naam database>   -   hiermee word je in de gekozen database geplaatst.
+- db   -   geeft de naam van de database weer waar je in zit.
+- db.<collection>.find()   -   geeft de inhoud van de database weer.
+- db.<collection>.find({ field: "value" })   -   zo kan je gericht zoeken in de database.
+- db.<collection>.find({ parent_field.embedded_field: "value" })   -   om een field binnen een embedded document te vinden.
 
 - db.<collection>.find({ field: {$gt/$lt/$gte/$lte: value} })
-- $gt, $lt - laat alle waarden zien die groter/kleiner zijn dan de  gegeven value.
-- $gte, $lte - laat alle waarden zien die groter/kleiner en gelijk aan de value is.
+- $gt, $lt   -   laat alle waarden zien die groter/kleiner zijn dan de  gegeven value.
+- $gte, $lte   -   laat alle waarden zien die groter/kleiner en gelijk aan de value is.
 
-- db.<collection>.find({ field: "value" }).sort("field": 1) - zo sorteer je alfabetisch.
-- db.<collection>.find({ field: "value" }).sort("field": -1) - zo sorteer je van hoog naar laag.
-- db.<collection>.find( <query>, { <projection_field_1>: <0 or 1>, <projection_field_2>: <0 or 1>}) - zo geef je mee welke velden worden teruggegeven.
-- db.<collection>.find({ <field>: { $all: [ <value1>, <value2>, … ] } }) - zo pak je alles van de values die je erbij zet.
-- db.<collection>.find({ <field>: { $elemMatch: { <operator>: <value>, <operator2>: <value2> } } }) - elemMatch wordt gebruikt om ten minste 1 criteria te voldoen.
+- db.<collection>.find({ field: "value" }).sort("field": 1)   -   zo sorteer je alfabetisch.
+- db.<collection>.find({ field: "value" }).sort("field": -1)   -   zo sorteer je van hoog naar laag.
+- db.<collection>.find( <query>, { <projection_field_1>: <0 or 1>, <projection_field_2>: <0 or 1>})   -   zo geef je mee welke velden worden teruggegeven.
+- db.<collection>.find({ <field>: { $all: [ <value1>, <value2>, … ] } })   -   zo pak je alles van de values die je erbij zet.
+- db.<collection>.find({ <field>: { $elemMatch: { <operator>: <value>, <operator2>: <value2> } } })   -   elemMatch wordt gebruikt om ten minste 1 criteria te voldoen.
 
 
-3. beheer, hoe MongoDB configureren
+# beheer, hoe MongoDB configureren
