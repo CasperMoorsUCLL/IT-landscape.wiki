@@ -66,6 +66,10 @@ Ga naar de website "https://docs.docker.com/desktop/".
      - docker build: docker build -t <image_name>, Bouwt een Docker-image vanuit een Dockerfile in de huidige directory. 
      - docker ps: docker ps, Toont actieve Docker-containers met hun status, ID en poortinformatie.
      - docker images: docker images, Geeft een lijst weer van alle gedownloade of gemaakte Docker-images op je systeem.
+
+     - hier is een voorbeeld hoe dit eruit kan zien:
+![docker commands voorbeelden](https://github.com/CasperMoorsUCLL/IT-landscape/assets/113981445/ca188f0d-64af-48d3-ad72-218eec421d77)
+
  
 
 # 4. Dockerfile:
