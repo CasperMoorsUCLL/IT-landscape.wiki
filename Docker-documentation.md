@@ -13,6 +13,7 @@ Ga naar de website "https://docs.docker.com/desktop/".
 ![install docker](https://github.com/CasperMoorsUCLL/IT-landscape/assets/113981445/2a6daa62-2332-4dfb-a801-f363b7e4c195)
   * docker voor windows:
       - Druk op windows op de foto hierboven. Download de installer door de download knop op de docker website.
+![docker window](https://github.com/CasperMoorsUCLL/IT-landscape/assets/113981445/f7d32ccf-8762-4547-8554-5ab9bbf5e634)
       - Double-click Docker Desktop Installer.exe om de installer te runnen. By default, Docker Desktop is geïnstalleerd op C:\Program 
         Files\Docker\Docker.
       - Wanneer gevraagd, zorg ervoor dat de Use WSL 2 is geselecteerd, en niet de Hyper-V optie op de Configuratie pagina is geselecteerd of niet, 
@@ -22,7 +23,8 @@ Ga naar de website "https://docs.docker.com/desktop/".
       - Selecteer wanneer de installatie succesvol is Dichtbij om het installatieproces te voltooien.
 
   * docker voor macOS:
-      - Druk op Mac op de foto hierboven.
+      - Druk op Mac op de bovenste foto.
+![docker mac](https://github.com/CasperMoorsUCLL/IT-landscape/assets/113981445/6458fde3-f358-45bd-bd42-83f2a4fbe225)
       - Download het installatieprogramma met de downloadknoppen bovenaan de pagina of vanaf de release notes(https://docs.docker.com/desktop/release- 
         notes/).
       - Dubbelklikken Docker.dmg om het installatieprogramma te openen en sleep vervolgens het Docker-pictogram naar de Toepassingen map. Standaard is 
@@ -41,7 +43,7 @@ Ga naar de website "https://docs.docker.com/desktop/".
 
 
   * docker voor Linux(Ubuntu):
-      - Druk op Linux op de foto hierboven.
+      - Druk op Linux op de bovenste foto.
       - update eerst het pakketsysteem met het commando: sudo apt-get update
       - daarna het commando: sudo apt-get install ./docker-desktop-<version>-<arch>.deb
       - Het post-install script: - Stelt de mogelijkheid in op het Docker Desktop-binaire bestand om bevoorrechte poorten in kaart te brengen en 
