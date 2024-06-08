@@ -9,9 +9,10 @@
     uitvoeren ervan aanzienlijk verminderen.
 
 # 2. Installatie-instructies:
+Ga naar de website "https://docs.docker.com/desktop/".
+![install docker](https://github.com/CasperMoorsUCLL/IT-landscape/assets/113981445/2a6daa62-2332-4dfb-a801-f363b7e4c195)
   * docker voor windows:
-      - Download de installer door de download knop op de docker website, of van de release notes (https://docs.docker.com/desktop/release- 
-        notes/).
+      - Druk op windows op de foto hierboven. Download de installer door de download knop op de docker website.
       - Double-click Docker Desktop Installer.exe om de installer te runnen. By default, Docker Desktop is geïnstalleerd op C:\Program 
         Files\Docker\Docker.
       - Wanneer gevraagd, zorg ervoor dat de Use WSL 2 is geselecteerd, en niet de Hyper-V optie op de Configuratie pagina is geselecteerd of niet, 
@@ -21,6 +22,7 @@
       - Selecteer wanneer de installatie succesvol is Dichtbij om het installatieproces te voltooien.
 
   * docker voor macOS:
+      - Druk op Mac op de foto hierboven.
       - Download het installatieprogramma met de downloadknoppen bovenaan de pagina of vanaf de release notes(https://docs.docker.com/desktop/release- 
         notes/).
       - Dubbelklikken Docker.dmg om het installatieprogramma te openen en sleep vervolgens het Docker-pictogram naar de Toepassingen map. Standaard is 
@@ -39,6 +41,7 @@
 
 
   * docker voor Linux(Ubuntu):
+      - Druk op Linux op de foto hierboven.
       - update eerst het pakketsysteem met het commando: sudo apt-get update
       - daarna het commando: sudo apt-get install ./docker-desktop-<version>-<arch>.deb
       - Het post-install script: - Stelt de mogelijkheid in op het Docker Desktop-binaire bestand om bevoorrechte poorten in kaart te brengen en 
