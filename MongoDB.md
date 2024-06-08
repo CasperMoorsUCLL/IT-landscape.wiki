@@ -1,4 +1,5 @@
 # inleiding MongoDB
+![MongDB_Logo](https://github.com/CasperMoorsUCLL/IT-landscape/assets/113981445/b6bd6a6b-6c14-49b1-a5d5-ce8fea3ed9d9)
 
 MongoDB is een open-source NoSQL-database die wordt beheerd door MongoDB Inc. Het valt onder de categorie van documentgeoriënteerde databases, dit betekent dat het gegevens opslaat in JSON-achtige documenten met dynamische schema's. Dit maakt het flexibel en scaleable, en het kan goed omgaan met ongestructureerde gegevens.
 
