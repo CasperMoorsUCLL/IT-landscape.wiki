@@ -23,8 +23,8 @@ MongoDB wordt vaak gebruikt in moderne applicaties die snel moeten kunnen scalen
 - db.<collection>.find({ <field>: { $all: [ <value1>, <value2>, … ] } })   -   zo pak je alles van de values die je erbij zet.
 - db.<collection>.find({ <field>: { $elemMatch: { <operator>: <value>, <operator2>: <value2> } } })   -   elemMatch wordt gebruikt om ten minste 1 criteria te voldoen.
 
-
 # beheer, hoe MongoDB configureren
+![mongodb_container](https://github.com/CasperMoorsUCLL/IT-landscape/assets/113981445/0df30bfd-bb8f-4814-ac73-7e7dd2b0fabd)
 - stap 1: download de officiële MongoDB docker image met deze commando in de powershell: 
 docker pull mongo
 
