@@ -25,3 +25,22 @@ MongoDB wordt vaak gebruikt in moderne applicaties die snel moeten kunnen scalen
 
 
 # beheer, hoe MongoDB configureren
+- stap 1: download de officiële MongoDB docker image met deze commando in de powershell: 
+docker pull mongo
+
+- stap 2: run de MongoDB container met deze commando:
+docker run --name mongodb-container -d -p 27017:27017 -v mongodbdata:/data/db mongo
+
+- stap 3: controleer of de container draait met deze commando:
+docker ps
+
+- voor de authenticatie maak je een gebruiker aan met adminrechten door de container te starten in een interactief shell. Dit doe je met dit commando:
+docker exec -it mongodb-container mongo
+
+- in mongoDB maak je een admin gebruiker aan met deze query:
+use admin db.createUser( { user: "admin", pwd: "adminpassword", roles: [ { role: "userAdminAnyDatabase", db: "admin" } ]})
+
+- je stopt de container met dit commando:
+docker stop mongodb-container
+ - je kan de MongoDB container opnieuw starten met authenticatie ingeschakeld met dit commando:
+docker run --name mongodb-container -d -p 27017:27017 -v mongodbdata:/data/db -e MONGO_INITDB_ROOT_USERNAME=admin -e MONGO_INITDB_ROOT_PASSWORD=adminpassword mongo
